@@ -1,22 +1,36 @@
-# HTML Navbar
+# Animated Website Design — Socially
 
-Une navbar responsive en HTML, CSS et JavaScript vanille.
+A responsive animated landing page for **Socially**, a social media platform. Built with pure HTML and CSS, featuring smooth entrance animations.
 
-## Fonctionnalités
+## Preview
 
-- Barre de navigation avec logo, liens et bouton d'action
-- Menu déroulant pour mobile avec icône hamburger (Font Awesome)
-- Transition animée entre l'icône hamburger et l'icône de fermeture
+![Screenshot](assets/screenshot-1.png)
 
-## Structure
+## Features
 
-- `index.html` — Structure de la page et logique JS
-- `style.css` — Styles de la navbar et du menu mobile
+- Responsive navbar with logo, navigation links, and CTA buttons
+- Hero section with animated text and feature image
+- CSS entrance animations on page load
+- Clean, modern design with pink/magenta accent colors
 
-## Illustrations
+## Tech Stack
 
-Image sur grand écran
-![Image sur grand ecran](assets/screenshot-1.png)
+- HTML5
+- CSS3 (animations, flexbox)
 
-Image sur petit écran
-![Image sur petit ecran](assets/screenshot-2.png)
+## Getting Started
+
+Open `index.html` in your browser — no build step required.
+
+## Project Structure
+
+```
+html-css-snippets/
+├── index.html
+├── style.css
+├── assets/
+│   └── screenshot-1.png
+└── images/
+    ├── logo.png
+    └── pic.png
+```

@@ -1,61 +1,33 @@
-<!doctype html>
+<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <title>My Website</title>
-    <meta name="description" content="This is a description of my website." />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header>
-      <div class="navbar">
-        <div class="logo"><a href="#">My Website</a></div>
-        <ul class="links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <a href="#" class="action-btn">Get Started</a>
-        <div class="toggle-btn">
-          <i class="fas fa-bars"></i>
-        </div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Website Design</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hero">
+    <nav>
+      <img src="images/logo.png" class="logo" >
+      <ul>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">How it works</a></li>
+        <li><a href="#">Privacy</a></li>
+      </ul>
+      <div>
+        <a href="#" class="login-btn">Log in</a>
+        <a href="#" class="btn">Download App</a>
       </div>
-      <div class="dropdown-menu">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="#" class="action-btn">Get Started</a></li>
-      </div>
-    </header>
-    <main>
-        <section id="hero">
-            <h1>Welcome to My Website</h1>
-            <p>This is a simple hero section with <br>a call to action.</p>
-        </section>
-    </main>
-
-    <script>
-      const toggleBtn = document.querySelector(".toggle-btn");
-      const dropdownMenu = document.querySelector(".dropdown-menu");
-      const toggleIcon = toggleBtn.querySelector(".fas");
-
-      toggleBtn.addEventListener("click", () => {
-        dropdownMenu.classList.toggle("open");
-        const isOpen = dropdownMenu.classList.contains("open");
-
-        toggleIcon.classList = isOpen ? "fas fa-times" : "fas fa-bars";
-      });
-    </script>
-  </body>
+    </nav>
+    <div class="content">
+      <h1 class="anim">Make <br> New Friends</h1>
+      <p class="anim">Socially is a mew social media plateforme to make friend online in the world. <br/>
+        Now let's explore all it's amazing features</p>
+        <a href="#" class="btn anim"> Join Now</a>
+    </div>
+    <img src="images/pic.png" class="feature-img anim" >
+  </div>
+</body>
 </html>
