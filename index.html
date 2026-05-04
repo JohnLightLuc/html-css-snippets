@@ -1,33 +1,367 @@
-<!DOCTYPE html>
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Animated Website Design</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div class="hero">
-    <nav>
-      <img src="images/logo.png" class="logo" >
-      <ul>
-        <li><a href="#">Features</a></li>
-        <li><a href="#">How it works</a></li>
-        <li><a href="#">Privacy</a></li>
-      </ul>
-      <div>
-        <a href="#" class="login-btn">Log in</a>
-        <a href="#" class="btn">Download App</a>
-      </div>
-    </nav>
-    <div class="content">
-      <h1 class="anim">Make <br> New Friends</h1>
-      <p class="anim">Socially is a mew social media plateforme to make friend online in the world. <br/>
-        Now let's explore all it's amazing features</p>
-        <a href="#" class="btn anim"> Join Now</a>
-    </div>
-    <img src="images/pic.png" class="feature-img anim" >
-  </div>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffe Website</title>
+    <!-- Fontawesome icons  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header>
+      <nav class="navbar section-content">
+        <a href="#" class="nav-logo">
+          <h2 class="text-logo">☕ Coffee</h2>
+        </a>
+        <ul class="nav-menu">
+          <button id="menu-close-button" class="fas fa-times"></button>
+          <li class="nav-item">
+            <a href="#hero" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#menu" class="nav-link">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a href="#testimonials" class="nav-link">Testimonials</a>
+          </li>
+          <li class="nav-item">
+            <a href="#gallery" class="nav-link">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+        <button id="menu-open-button" class="fas fa-bars"></button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <section class="hero-section" id="hero">
+        <div class="section-content">
+          <div class="hero-details">
+            <h2 class="title">Best Coffee</h2>
+            <h3 class="subtile">
+              Make your day great with our special coffee!
+            </h3>
+            <p class="description">
+              Welcome to our coffee paradise, where every bean tells a story and
+              every cup sparks joy.
+            </p>
+            <div class="buttons">
+              <a href="#" class="button order-now">Order Now</a>
+              <a href="#" class="button contact-us">Contact Us</a>
+            </div>
+          </div>
+
+          <div class="hero-image-wrapper">
+            <img
+              src="images/coffee-hero-section.png"
+              alt="hero"
+              class="hero-image"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- About section -->
+      <section class="about-section" id="about">
+        <div class="section-content">
+          <div class="about-image-wrapper">
+            <img
+              src="images/about-image.jpg"
+              alt="About"
+              srcset=""
+              class="about-image"
+            />
+          </div>
+          <div class="about-details">
+            <h2 class="section-title">About Us</h2>
+            <p class="text">
+              At coffee House in Berdorf, Germany, we pride ourselves on being a
+              go-to destination for coffee lovers and conversation seekers
+              alike. We're dedicated to providing an exceptionnal coffee
+              experience in a cozy and inviting atmosphere, where guests can
+              relax, unwind, and enjoy their time in comfort
+            </p>
+            <div class="social-link-list">
+              <a href="#" class="social-link">
+                <i class="fa-brands fa-facebook"></i
+              ></a>
+              <a href="#" class="social-link">
+                <i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="social-link">
+                <i class="fa-brands fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu section -->
+      <section class="menu-section" id="menu">
+        <h2 class="section-title">Our Menu</h2>
+        <div class="section-content">
+          <ul class="menu-list">
+            <li class="menu-item">
+              <img
+                src="images/hot-beverages.png"
+                alt="Hot Beverages"
+                class="menu-image"
+              />
+              <h3 class="name">Hot Beverages</h3>
+              <p class="text">
+                Wide range of Streaming hot coffee to make you fresh and light.
+              </p>
+            </li>
+            <li class="menu-item">
+              <img
+                src="images/cold-beverages.png"
+                alt="Hot Beverages"
+                class="menu-image"
+              />
+              <h3 class="name">Cold Beverages</h3>
+              <p class="text">
+                Creamy and icy refreshing drink to make feel refresh.
+              </p>
+            </li>
+            <li class="menu-item">
+              <img
+                src="images/refreshment.png"
+                alt="refreshment"
+                class="menu-image"
+              />
+              <h3 class="name">Refreshment</h3>
+              <p class="text">
+                Fruit and icy refreshment drink to make feel refresh.
+              </p>
+            </li>
+            <li class="menu-item">
+              <img
+                src="images/special-combo.png"
+                alt="Special combos"
+                class="menu-image"
+              />
+              <h3 class="name">Refreshment</h3>
+              <p class="text">Your favorite eating and drinking combations.</p>
+            </li>
+            <li class="menu-item">
+              <img src="images/desserts.png" alt="Dessert" class="menu-image" />
+              <h3 class="name">Dessert</h3>
+              <p class="text">
+                Satiate your palate and take you on a culinary treat.
+              </p>
+            </li>
+            <li class="menu-item">
+              <img
+                src="images/burger-frenchfries.png"
+                alt="Burger & French Frites "
+                class="menu-image"
+              />
+              <h3 class="name">Burger & French Frites</h3>
+              <p class="text">Quick bites to satisfy your small size hunger.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Testimonials section -->
+      <section class="testimonials-section" id="testimonials">
+        <h2 class="section-title">Testimonials</h2>
+        <div class="section-content swiper">
+          <div class="slider-container">
+            <div class="slider-wrapper">
+              <ul class="testimonials-list swiper-wrapper">
+                <li class="testimonial swiper-slide">
+                  <img
+                    src="images/user-1.jpg"
+                    alt="User"
+                    class="user-image"
+                    srcset=""
+                  />
+                  <h3 class="name">Sarah Johnson</h3>
+                  <i class="feedback"
+                    >"Great coffee and friendly staff. Can't wait to visit
+                    again!"</i
+                  >
+                </li>
+                <li class="testimonial swiper-slide">
+                  <img
+                    src="images/user-2.jpg"
+                    alt="User"
+                    class="user-image"
+                    srcset=""
+                  />
+                  <h3 class="name">James Wilson</h3>
+                  <i class="feedback"
+                    >"Great expresso and blend! Can't wait to visit again!"</i
+                  >
+                </li>
+                <li class="testimonial swiper-slide">
+                  <img
+                    src="images/user-3.jpg"
+                    alt="User"
+                    class="user-image"
+                    srcset=""
+                  />
+                  <h3 class="name">Michael Brown</h3>
+                  <i class="feedback"
+                    >"Fanstastic coffee and service. Fresh and aromatic. Quick
+                    shipping!"</i
+                  >
+                </li>
+                <li class="testimonial swiper-slide">
+                  <img
+                    src="images/user-4.jpg"
+                    alt="User"
+                    class="user-image"
+                    srcset=""
+                  />
+                  <h3 class="name">Emily Harris</h3>
+                  <i class="feedback"
+                    >"Excellent quantity! Fresh beans and quick delivery. High
+                    recommend."</i
+                  >
+                </li>
+                <li class="testimonial swiper-slide">
+                  <img
+                    src="images/user-5.jpg"
+                    alt="User"
+                    class="user-image"
+                    srcset=""
+                  />
+                  <h3 class="name">Anthony Thompson</h3>
+                  <i class="feedback"
+                    >"Bst decaf I've tried! Smooth and flavorful. Arrived
+                    promtly."</i
+                  >
+                </li>
+              </ul>
+            </div>
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+
+            <!-- If we need navigation buttons -->
+            <div class="swiper-slide-button swiper-button-prev"></div>
+            <div class="swiper-slide-button swiper-button-next"></div>
+
+            <!-- If we need scrollbar -->
+            <div class="swiper-scrollbar"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery section -->
+      <section class="gallery-section" id="gallery">
+        <h2 class="section-title">Gallery</h2>
+        <div class="section-content">
+          <ul class="gallery-list">
+            <li class="gallery-item">
+              <img src="images/gallery-1.jpg" alt="Gallery" srcset="" class="gallery-image">
+            </li>
+            <li class="gallery-item">
+              <img src="images/gallery-2.jpg" alt="Gallery" srcset="" class="gallery-image">
+            </li>
+            <li class="gallery-item">
+              <img src="images/gallery-3.jpg" alt="Gallery" srcset="" class="gallery-image">
+            </li>
+            <li class="gallery-item">
+              <img src="images/gallery-4.jpg" alt="Gallery" srcset="" class="gallery-image">
+            </li>
+            <li class="gallery-item">
+              <img src="images/gallery-5.jpg" alt="Gallery" srcset="" class="gallery-image">
+            </li>
+             <li class="gallery-item">
+              <img src="images/gallery-6.jpg" alt="Gallery" srcset="" class="gallery-image">
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section class="contact-section" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="section-content">
+            <ul class="contact-info-list">
+              <li class="contact-info">
+                <i class="fa-solid fa-location-crosshairs"></i>
+                <p>123 Main Street, City, Country</p>
+              </li>
+              <li class="contact-info">
+                <i class="fa-regular fa-envelope"></i>
+                <p>info@coffeeshop.com</p>
+              </li>
+              <li class="contact-info">
+                <i class="fa-solid fa-phone"></i>
+                <p>+1 (123) 456-7890</p>
+              </li>
+              <li class="contact-info">
+                <i class="fa-regular fa-clock"></i>
+                <p>Monday - Friday 9:00 AM - 5:00 PM</p>
+              </li>
+              <li class="contact-info">
+                <i class="fa-regular fa-clock"></i>
+                <p>Saturday - 10:00AM - 3:00PM</p>
+              </li>
+              <li class="contact-info">
+                <i class="fa-regular fa-clock"></i>
+                <p>Sunday - Sunday Closed</p>
+              </li>
+              <li class="contact-info">
+                <i class="fa-solid fa-globe"></i>
+                <p>www.coffeeshop.com</p>
+              </li>
+            </ul>
+            <form action="" class="contact-form">
+              <input type="text" placeholder="Your name" class="form-input"  required />
+              <input type="email" placeholder="Your email" class="form-input" required />
+              <textarea placeholder="Your message" class="form-input" required></textarea>
+              <button type="submit" class="submit-button">Submit</button>
+            </form>
+        </div> 
+      </section>
+
+      <!-- Footer section -->
+       <footer class="footer-section">
+        <div class="section-content">
+            <p class="copyright-text">&copy; 2023 Coffee Shop. All rights reserved.</p>
+
+            <div class="social-link-list">
+              <a href="#" class="social-link">
+                <i class="fa-brands fa-facebook"></i
+              ></a>
+              <a href="#" class="social-link">
+                <i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="social-link">
+                <i class="fa-brands fa-instagram"></i
+              ></a>
+            </div>
+            <p class="policy-text">
+              <a href="#" class="policy-link">Privacy Policy</a>
+              <span class="separator">.</span>
+              <a href="#" class="policy-link">Terms & Conditions</a>
+            </p>
+        </div>
+         
+       </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
 </html>
